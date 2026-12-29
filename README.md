@@ -1,7 +1,7 @@
 # Product A — Backlog và báo cáo tiến độ (LAB-5)
 
 - **Tên dự án:** Hệ thống hỗ trợ vận hành chợ bán buôn thủy sản (Product A, khách hàng hư cấu)
-- **Mã học viên:** ✍ _(học viên điền)_
+- **Mã học viên:** phutq-3606 (tên tài khoản GitHub của học viên)
 - **Đề:** Product A — sàn đấu giá thủy sản
 
 Toàn bộ nội dung ở đây là bài thực hành. Khách hàng, số liệu, người phụ trách và sprint đều là giả lập. Repo chỉ chứa nội dung tự viết: tài liệu khách chỉ được nhắc bằng mã tham chiếu, không chép lại.
