@@ -20,6 +20,8 @@
 | Todo, chuyển sang Sprint 2 | 1 | 5 | #52 chưa bắt đầu: BE-B dùng hết thời gian cho #80 |
 | **Tổng kế hoạch Sprint 1** | **18** | **61** | |
 
+**Số Sprint 1 đã được tính lại một lần.** #14 được sửa từ 1 thành 2 SWP ở bước kiểm của người ngày 2026-12-29, sau khi sprint giả lập đã kết thúc. Bản trước ghi kế hoạch 60, xong 38; bản này ghi 61 và 39. Xem mục 2 của [estimate.md](estimate.md).
+
 Toàn backlog sau Sprint 1: 12 issue xong (39 SWP), 64 issue còn lại (328 SWP). Với tốc độ 39 SWP mỗi sprint, phần còn lại cần khoảng 9 sprint nữa. Con số này chỉ có một điểm dữ liệu, lại là giả lập, nên chưa dùng để cam kết ngày.
 
 **Kế hoạch Sprint 2 (2026-12-28 đến 2027-01-10):** 9 issue, 42 SWP: 6 issue chuyển sang (22 SWP) và #41, #43, #24. 55 issue còn lại chưa xếp sprint.
