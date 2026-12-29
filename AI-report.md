@@ -42,7 +42,7 @@ Các file Markdown ở gốc repo được sinh bằng script từ dữ liệu b
 | Kịch bản sprint đầu tiên đóng #18 và #40, trong khi PREMISE và bảng chia việc vẫn coi hai câu hỏi đó còn mở | Rà chéo giữa kịch bản và tài liệu trước khi mở công khai | Mở lại hai issue, chuyển sang Sprint 2, sinh lại báo cáo tiến độ |
 | Ngày đóng issue trên GitHub là ngày thật (2026-12-29), không phải ngày giả lập | Biết trước khi làm: GitHub không cho lùi ngày đóng | Burndown là bảng trong [progress-report.md](progress-report.md), ghi rõ là giả lập; biểu đồ tự động của GitHub không dùng được cho sprint này |
 
-**Kiểm tra truy cập công khai.** Ngày 2026-12-29, sau khi mở công khai, repo, trang Project và file báo cáo HTML được tải thử bằng yêu cầu không kèm đăng nhập. Kết quả ghi ở cuối file này. Đây không phải là mở bằng trình duyệt ẩn danh; bước đó do học viên làm.
+**Kiểm tra truy cập công khai.** Ngày 2026-12-29, sau khi mở công khai, repo, trang Project và file báo cáo HTML được tải thử bằng yêu cầu không kèm đăng nhập. Kết quả ghi ở cuối file này. Bước mở bằng cửa sổ ẩn danh trên máy học viên do học viên làm.
 
 ## 3. Điểm đặc biệt, chỗ được và chỗ chưa được
 
@@ -63,4 +63,17 @@ Các file Markdown ở gốc repo được sinh bằng script từ dữ liệu b
 
 ## Kết quả kiểm tra truy cập công khai
 
-ACCESS_CHECK_PLACEHOLDER
+Kiểm ngày 2026-12-29, ngay sau khi mở công khai, không kèm thông tin đăng nhập:
+
+| Đích | Cách thử | Kết quả |
+|---|---|---|
+| Trang repo | Yêu cầu HTTP không đăng nhập | 200 |
+| Một trang issue (#10) | Yêu cầu HTTP không đăng nhập | 200 |
+| Trang GitHub Project | Yêu cầu HTTP không đăng nhập, và mở bằng một trình duyệt chưa đăng nhập GitHub | 200; trình duyệt hiện đủ 12 epic cùng tiến độ sub-issue |
+| File `swp-report/report.html` (bản raw) | Yêu cầu HTTP không đăng nhập | 200, đúng kích thước file trong repo |
+| Clone repo | `git clone` với credential helper bị tắt | Thành công, đủ 6 file Markdown và thư mục `swp-report` |
+
+**Chưa làm.**
+
+- Project hiện chỉ có một view dạng bảng. View dạng board (cột theo Status) phải tạo bằng giao diện web của GitHub: mở Project, bấm "New view", chọn "Board". Bước này cần tài khoản của học viên.
+- Học viên chưa mở lại bằng cửa sổ ẩn danh của chính mình.
