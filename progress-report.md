@@ -9,18 +9,18 @@
 - **Ngày lập báo cáo:** 2026-12-28, ngày đầu của Sprint 2
 - **Đội giả lập:** PL, BE-A, BE-B, FE-A, QA-A
 
-**Tóm tắt.** Sprint 1 xong 38 trên 60 SWP kế hoạch (63%). Nền tảng migration và môi trường kiểm thử đã có, nên các epic nghiệp vụ bắt đầu được từ Sprint 2. Ba câu hỏi gửi khách chưa có trả lời (#2, #17, #18) và đang chặn #29 cùng các issue thuế, hạn thanh toán của 完納奨励金.
+**Tóm tắt.** Sprint 1 xong 39 trên 61 SWP kế hoạch (63%). Nền tảng migration và môi trường kiểm thử đã có, nên các epic nghiệp vụ bắt đầu được từ Sprint 2. Ba câu hỏi gửi khách chưa có trả lời (#2, #17, #18) và đang chặn #29 cùng các issue thuế, hạn thanh toán của 完納奨励金.
 
 ## 2. Trạng thái issue của Sprint 1
 
 | Trạng thái | Số issue | Tổng SWP | Ghi chú |
 |---|---|---|---|
-| Done | 12 | 38 | Gồm khung migration (#20), nền tảng lịch chạy nền (#80), bảng tệp và API tải lên (#58), khung giao diện tiếng Nhật (#26) và 5 issue làm rõ |
+| Done | 12 | 39 | Gồm khung migration (#20), nền tảng lịch chạy nền (#80), bảng tệp và API tải lên (#58), khung giao diện tiếng Nhật (#26) và 5 issue làm rõ |
 | In Progress, chuyển sang Sprint 2 | 5 | 17 | #2, #17 và #18 đã gửi câu hỏi, chờ khách. #40 đã có đề xuất quy tắc, chưa cập nhật spec. #27 bắt đầu muộn vì #20 xong trễ một ngày |
 | Todo, chuyển sang Sprint 2 | 1 | 5 | #52 chưa bắt đầu: BE-B dùng hết thời gian cho #80 |
-| **Tổng kế hoạch Sprint 1** | **18** | **60** | |
+| **Tổng kế hoạch Sprint 1** | **18** | **61** | |
 
-Toàn backlog sau Sprint 1: 12 issue xong (38 SWP), 64 issue còn lại (326 SWP). Với tốc độ 38 SWP mỗi sprint, phần còn lại cần khoảng 9 sprint nữa. Con số này chỉ có một điểm dữ liệu, lại là giả lập, nên chưa dùng để cam kết ngày.
+Toàn backlog sau Sprint 1: 12 issue xong (39 SWP), 64 issue còn lại (328 SWP). Với tốc độ 39 SWP mỗi sprint, phần còn lại cần khoảng 9 sprint nữa. Con số này chỉ có một điểm dữ liệu, lại là giả lập, nên chưa dùng để cam kết ngày.
 
 **Kế hoạch Sprint 2 (2026-12-28 đến 2027-01-10):** 9 issue, 42 SWP: 6 issue chuyển sang (22 SWP) và #41, #43, #24. 55 issue còn lại chưa xếp sprint.
 
@@ -32,11 +32,11 @@ SWP còn lại cuối mỗi ngày làm việc. Đường lý tưởng giảm đ�
 
 | Ngày | Ngày (giả lập) | Lý tưởng | Thực tế | Issue đóng trong ngày |
 |---|---|---|---|---|
-| 0 | đầu sprint | 60 | 60 | — |
-| 1 | 2026-12-14 | 54 | 60 | — |
-| 2 | 2026-12-15 | 48 | 58 | #14, #15 |
-| 3 | 2026-12-16 | 42 | 55 | #19 |
-| 4 | 2026-12-17 | 36 | 51 | #20 |
+| 0 | đầu sprint | 61 | 61 | — |
+| 1 | 2026-12-14 | 55 | 61 | — |
+| 2 | 2026-12-15 | 49 | 58 | #14, #15 |
+| 3 | 2026-12-16 | 43 | 55 | #19 |
+| 4 | 2026-12-17 | 37 | 51 | #20 |
 | 5 | 2026-12-18 | 30 | 48 | #16 |
 | 6 | 2026-12-21 | 24 | 44 | #22, #74 |
 | 7 | 2026-12-22 | 18 | 38 | #80 |
@@ -49,7 +49,7 @@ SWP còn lại cuối mỗi ngày làm việc. Đường lý tưởng giảm đ�
 - Ba ngày đầu gần như không giảm: chỉ các issue làm rõ nhỏ được đóng, còn #20 xong ở ngày 4 thay vì ngày 3. Mọi issue backend khác đều chờ nó, nên đường thực tế nằm trên đường lý tưởng suốt sprint.
 - #80 (6 SWP) chiếm trọn BE-B đến ngày 7, do phải chạy thử job mẫu 3 ngày liên tiếp mới đóng được. Vì vậy #52 không kịp bắt đầu.
 - Cuối sprint còn 22 SWP. Trong đó 9 SWP là ba issue chờ khách, đội không tự đóng được; 13 SWP là việc của đội bị trễ.
-- Lệch do kế hoạch, không do ước lượng: Sprint 1 xếp 60 SWP mà không trừ thời gian chờ #20. Sprint 2 xếp 42 SWP, gần với tốc độ thật hơn.
+- Lệch do kế hoạch, không do ước lượng: Sprint 1 xếp 61 SWP mà không trừ thời gian chờ #20. Sprint 2 xếp 42 SWP, gần với tốc độ thật hơn.
 
 ## 4. Rủi ro trễ tiến độ
 
@@ -57,6 +57,6 @@ SWP còn lại cuối mỗi ngày làm việc. Đường lý tưởng giảm đ�
 |---|---|---|---|---|
 | Khách chưa trả lời danh mục điều kiện gỡ tạm dừng cho 仲卸 | #2, chặn #29 và cả nhánh #30 | Epic tư cách bên tham gia (#4) không bắt đầu được trong Sprint 2; kéo theo #49 | Gửi lại câu hỏi kèm đề xuất danh mục 3 điều kiện để khách chỉ cần sửa. Nếu đến 2027-01-04 chưa có trả lời thì làm #29 với danh mục đề xuất và ghi là giả định | PL, gửi ngày 2026-12-29; quyết định ngày 2027-01-04 |
 | Khách chưa trả lời hạn thanh toán, bảng tỷ lệ, thuế | #17, chặn #65, #67, #72, #90, #54, #83 | Epic 完納奨励金 (#10) và phần thuế của 精算; đây là hạng mục khách quan tâm nhất | Tách câu hỏi làm ba phần để khách trả lời từng phần. Viết #65 với số ngày hạn là tham số cấu hình, để hàm không phải chờ con số của khách | PL, tách và gửi ngày 2026-12-29. BE-B bắt đầu #65 trong Sprint 3 |
-| Tốc độ thật thấp hơn kế hoạch (xong 63% ở Sprint 1) | Toàn backlog, 326 SWP còn lại | Ngày xong phần đã thiết kế lùi khoảng 3 sprint so với kế hoạch 60 SWP mỗi sprint | Lập kế hoạch Sprint 2 theo tốc độ thật. Sau Sprint 2 tính lại hệ số giờ trên SWP và báo khách ngày dự kiến mới | PL, cuối Sprint 2 (2027-01-10) |
+| Tốc độ thật thấp hơn kế hoạch (xong 63% ở Sprint 1) | Toàn backlog, 328 SWP còn lại | Ngày xong phần đã thiết kế lùi khoảng 3 sprint so với kế hoạch 61 SWP mỗi sprint | Lập kế hoạch Sprint 2 theo tốc độ thật. Sau Sprint 2 tính lại hệ số giờ trên SWP và báo khách ngày dự kiến mới | PL, cuối Sprint 2 (2027-01-10) |
 | Migration trạng thái giao dịch đụng view và hàm đang dùng | #43 (10 SWP), chặn #44, #45, #53 | Epic giao dịch (#6) và khóa ngày (#8) | Làm ngay đầu Sprint 2. Chạy thử trên bản sao dữ liệu mẫu trước khi gộp. Nếu quá 5 ngày chưa xong thì tách phần view thành sub-issue | BE-A, bắt đầu 2026-12-28; PL xem lại ngày 2027-01-04 |
 | QA-A chưa có việc ở Sprint 1 và Sprint 2 vì issue kiểm thử đều chờ hàm | #37, #48, #75 | Kiểm thử dồn về cuối, lỗi quy tắc 完納奨励金 bị phát hiện muộn | QA-A lập trước bảng tính tay ba kỳ cho #75 và dữ liệu mẫu cho #37, không chờ hàm | QA-A, trong Sprint 2 |

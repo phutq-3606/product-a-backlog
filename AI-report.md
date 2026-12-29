@@ -21,13 +21,13 @@ Các file Markdown ở gốc repo được sinh bằng script từ dữ liệu b
 
 - Dữ liệu backlog: mọi issue có cha tồn tại, phụ thuộc trỏ tới issue có thật, không có vòng phụ thuộc.
 - Kết quả của 5 agent chấm: đủ 76 issue, không thừa không thiếu; Scope và Complexity nằm trong thang cho phép; SWP khớp bảng tra. Skill kiểm lại lần nữa trước khi sinh báo cáo.
-- Tổng SWP trong tài liệu (364) bằng tổng trong báo cáo HTML và bằng tổng các epic.
+- Tổng SWP trong tài liệu (367) bằng tổng trong báo cáo HTML và bằng tổng các epic.
 - Nội dung công khai được quét tìm thông tin cá nhân, khóa bí mật và tên tổ chức trước khi mở công khai.
 
 **Con người kiểm ở bước nào.**
 
 - Học viên quyết định mở công khai repo và Project, với điều kiện bỏ hết thông tin nhạy cảm.
-- **Bước kiểm 5 issue đại diện của skill chưa được làm.** Skill dừng lại để hỏi học viên; học viên chưa trả lời, nên báo cáo được sinh ở chế độ bỏ qua. Điểm trên Project là điểm của AI, chưa có người chốt.
+- Học viên kiểm 5 issue đại diện do skill chọn, từng issue một, và sửa 2 trong 5 (#14 lên 2 điểm, #25 lên 12 điểm). Lần sinh báo cáo đầu tiên ở chế độ bỏ qua (364 SWP) đã được thay bằng bản đã hiệu chỉnh (367 SWP). 71 issue còn lại vẫn là điểm của AI.
 - Chưa có người đọc duyệt backlog, [PREMISE.md](PREMISE.md) và báo cáo tiến độ. Phần tự review của học viên: ✍ _(học viên điền)_
 
 **Vấn đề phát hiện và cách xử lý.**
@@ -38,7 +38,7 @@ Các file Markdown ở gốc repo được sinh bằng script từ dữ liệu b
 | Bản nháp đầu gộp cả kiểm thử vào issue viết hàm | Khi viết định nghĩa xong, thấy người viết hàm tự kiểm bài mình | Tách 7 issue kiểm thử riêng (PREMISE C-05) |
 | Skill yêu cầu worker không có công cụ; môi trường chạy không tạo được loại đó | Đọc quy định của skill trước khi chạy | Dùng agent thường, giới hạn bằng chỉ dẫn; ghi sai khác này vào phần lưu ý của báo cáo HTML |
 | Skill mặc định kiểm ước lượng đã có trên hệ thống đo KPI; lần chạy này không kết nối hệ thống đó | Đọc quy định của skill | Chạy ở chế độ "không kiểm được", ghi vào phần lưu ý của báo cáo |
-| #83 bị chấm với độ tin cậy thấp | Skill tự đánh dấu và chọn làm issue đại diện | Giữ nguyên điểm, ghi giả định H-05; cần người chốt |
+| #83 bị chấm với độ tin cậy thấp | Skill tự đánh dấu và chọn làm issue đại diện | Học viên xem và giữ 6 điểm; giả định H-05 vẫn còn |
 | Kịch bản sprint đầu tiên đóng #18 và #40, trong khi PREMISE và bảng chia việc vẫn coi hai câu hỏi đó còn mở | Rà chéo giữa kịch bản và tài liệu trước khi mở công khai | Mở lại hai issue, chuyển sang Sprint 2, sinh lại báo cáo tiến độ |
 | Ngày đóng issue trên GitHub là ngày thật (2026-12-29), không phải ngày giả lập | Biết trước khi làm: GitHub không cho lùi ngày đóng | Burndown là bảng trong [progress-report.md](progress-report.md), ghi rõ là giả lập; biểu đồ tự động của GitHub không dùng được cho sprint này |
 
@@ -54,7 +54,7 @@ Các file Markdown ở gốc repo được sinh bằng script từ dữ liệu b
 
 **Chỗ chưa tốt.**
 
-- Điểm chưa được người hiệu chỉnh. 5 agent có thể chấm lệch tay nhau giữa các lô, và bước kiểm đại diện chính là chỗ để phát hiện điều đó.
+- Người mới kiểm 5 trên 76 issue. Hai điểm sửa không lan sang issue nào khác vì không issue nào cùng nhóm đặc điểm, nên việc kiểm 5 issue gần như không nói gì về 71 issue còn lại. 5 agent cũng có thể chấm lệch tay nhau giữa các lô.
 - Hệ số 3.5 giờ trên SWP là giả định. Tổng giờ chỉ đáng tin sau khi có một sprint thật.
 - Sprint giả lập do chính AI viết kịch bản, nên các rủi ro trong báo cáo là rủi ro AI nghĩ ra, không phải rủi ro đội thật gặp.
 - AI chia việc từ thiết kế do chính nó viết ở LAB-4. Chỗ hở mà cả hai bước cùng không thấy thì vẫn còn đó; cần một người đọc độc lập.

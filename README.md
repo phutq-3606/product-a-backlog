@@ -10,8 +10,8 @@ Toàn bộ nội dung ở đây là bài thực hành. Khách hàng, số liệu
 
 - **Backlog chia từ bản thiết kế nào:** bộ thiết kế LAB-4 hoàn thành ngày 2026-12-28 (13 màn hình có spec, 7 detail design, 10 ADR, 18 thay đổi database Δ-01 đến Δ-18, 24 chỗ prototype khác thiết kế G-01 đến G-24). Ngày nộp LAB-4: ✍ _(học viên điền)_
 - **PREMISE.md:** có thay đổi so với LAB-4, xem [PREMISE.md](PREMISE.md). Bộ spec LAB-4 không được nộp lại ở repo này.
-- **Quy mô:** 12 epic, 76 issue được ước lượng (trong đó 12 là sub-issue của 4 issue cha), tổng 364 SWP, khoảng 1274 giờ.
-- **Sprint giả lập đã chạy:** Sprint 1, từ 2026-12-14 đến 2026-12-27. Kế hoạch 60 SWP, xong 38 SWP. Sprint 2 (2026-12-28 đến 2027-01-10) mới lập kế hoạch.
+- **Quy mô:** 12 epic, 76 issue được ước lượng (trong đó 12 là sub-issue của 4 issue cha), tổng 367 SWP, khoảng 1284.5 giờ.
+- **Sprint giả lập đã chạy:** Sprint 1, từ 2026-12-14 đến 2026-12-27. Kế hoạch 61 SWP, xong 39 SWP. Sprint 2 (2026-12-28 đến 2027-01-10) mới lập kế hoạch.
 
 ## Link
 
